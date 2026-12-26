@@ -1,4 +1,4 @@
-import logo from './logo.svg';
+import logo from './python-logo.png';
 import './App.css';
 
 function App() {
@@ -11,11 +11,11 @@ function App() {
         </p>
         <a
           className="App-link"
-          href="https://reactjs.org"
+          href="https://www.python.org"
           target="_blank"
           rel="noopener noreferrer"
         >
-          Learn React
+          Learn Python
         </a>
       </header>
     </div>
