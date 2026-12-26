@@ -1,4 +1,4 @@
-import logo from './python-logo.png';
+import logo from './propeller-logo.svg';
 import './App.css';
 
 function App() {
@@ -11,11 +11,11 @@ function App() {
         </p>
         <a
           className="App-link"
-          href="https://www.python.org"
+          href="https://www.propelleraero.com/dirtmate/"
           target="_blank"
           rel="noopener noreferrer"
         >
-          Learn Python
+          Learn about DirtMate
         </a>
       </header>
     </div>
